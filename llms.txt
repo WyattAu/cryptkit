@@ -1,0 +1,14 @@
+# cryptkit
+
+> Cryptographic primitives for Rust: HMAC-SHA256, AES-GCM, constant-time comparison, and secure random with zeroize. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [cryptkit](https://docs.rs/cryptkit): v0.1.1, Cryptographic primitives for Rust: HMAC-SHA256, AES-GCM, constant-time comparison, and secure random with zeroize
+
+## Docs
+
+- [cryptkit site](https://cryptkit.wyattau.com/)
+- [Source](https://github.com/WyattAu/cryptkit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
