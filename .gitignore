@@ -1,3 +1,4 @@
 /target
 *.crate
 mutants.out/
+.cargo/config.toml
